@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aas Angsita | Personal Web</title>
+  <style>
+    :root {
+      --bg: #120a10;
+      --card-bg: #1e111a;
+      --text: #fdf2f8;
+      --text-muted: #f472b6;
+      --accent: #ec4899;
+      --accent-hover: #f43f5e;
+      --border: rgba(236, 72, 153, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 2.5rem 1rem;
+    }
+
+    .container {
+      max-width: 650px;
+      width: 100%;
+    }
+
+    /* Header Profile */
+    .profile-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      object-fit: cover;
+      margin-bottom: 1rem;
+      box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+      color: #fff;
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 1rem;
+    }
+
+    .bio {
+      color: var(--text);
+      font-size: 0.95rem;
+      max-width: 500px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    /* Cards Sections */
+    .section {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .skill-badge {
+      background: rgba(236, 72, 153, 0.12);
+      color: #fbcfe8;
+      padding: 0.4rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+    }
+
+    .principle-box {
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--accent);
+      padding: 0.8rem 1rem;
+      border-radius: 0 8px 8px 0;
+      color: #fbcfe8;
+      font-size: 0.9rem;
+    }
+
+    /* Links / Contact */
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .link-item {
+      display: block;
+      padding: 0.85rem 1rem;
+      background: rgba(236, 72, 153, 0.08);
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      text-align: center;
+      transition: all 0.2s ease;
+      border: 1px solid var(--border);
+    }
+
+    .link-item:hover {
+      background: var(--accent);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.4);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      margin-top: 2.5rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Header / Profil -->
+    <header class="profile-header">
+      <img src="https://via.placeholder.com/150/ec4899/ffffff?text=Aas" alt="Foto Profile Aas Angsita" class="avatar" />
+      <h1>Aas Angsita</h1>
+      <p class="subtitle">Personal Web Page</p>
+      <p class="bio">
+        Selamat datang! Saya Aas, menyukai hal-hal yang simpel, kulineran, jalan-jalan santai, dan pastinya es dingin dengan es batu melimpah. 🧊✨
+      </p>
+    </header>
+
+    <!-- Hal Yang Disukai -->
+    <section class="section">
+      <h2 class="section-title">Hal Yang Disukai 💖</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">✈️ Jalan-jalan</span>
+        <span class="skill-badge">🥘 Seblak Pedas</span>
+        <span class="skill-badge">🥟 Dimsum</span>
+        <span class="skill-badge">🧊 Minuman Dingin (Ekstra Es Batu)</span>
+        <span class="skill-badge">🌸 Serba Pink</span>
+      </div>
+    </section>
+
+    <!-- Prinsip & Vibes -->
+    <section class="section">
+      <h2 class="section-title">Prinsip Hidup ✌️</h2>
+      <div class="principle-box">
+        Simple & Peace of Mind: Nggak suka hal-hal bertema drama dan lebih memilih fokus pada hidup sendiri tanpa perlu ikut campur urusan orang lain.
+      </div>
+    </section>
+
+    <!-- Tautan Sosial / Kontak -->
+    <section class="section">
+      <h2 class="section-title">Mari Berteman 🤝</h2>
+      <div class="links-list">
+        <a href="https://github.com/username-aas" target="_blank" class="link-item">GitHub Saya</a>
+        <a href="https://instagram.com/username-aas" target="_blank" class="link-item">Instagram Saya</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>©️ 2026 Aas Angsita. Hosted on Vercel via GitHub.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
